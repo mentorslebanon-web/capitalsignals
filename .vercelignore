@@ -1,0 +1,7 @@
+/api
+/.vercel
+*.py
+requirements.txt
+.data
+node_modules
+.next
